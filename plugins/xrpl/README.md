@@ -8,7 +8,7 @@ Requires Node 22.13 or later.
 
 ```
 /plugin marketplace add florent-uzio/skills
-/plugin install xrpl@florent-uzio-plugins
+/plugin install xrpl@florent-uzio
 ```
 
 Restart Claude Code, then run `/mcp` to check that `xrpl` is connected.
