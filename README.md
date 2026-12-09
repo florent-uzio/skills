@@ -4,14 +4,14 @@ My Claude Code agent skills for working with Ripple Custody and day-to-day engin
 
 ## Quickstart
 
-In Claude Code, install the skills as the `florent-uzio` plugin:
+In Claude Code, install the skills as the `florent-uzio-skills` plugin:
 
 ```
 /plugin marketplace add florent-uzio/skills
-/plugin install florent-uzio@florent-uzio-plugins
+/plugin install florent-uzio-skills@florent-uzio
 ```
 
-The skills are then named `/florent-uzio:<skill>`, e.g. `/florent-uzio:post-merge-cleanup`.
+The skills are then named `/florent-uzio-skills:<skill>`, e.g. `/florent-uzio-skills:post-merge-cleanup`.
 
 For other coding agents, or to pick skills one by one:
 
@@ -38,4 +38,4 @@ General-purpose skills for day-to-day work.
 
 ### Plugins
 
-- **[xrpl](./plugins/xrpl/README.md)** — Claude Code plugin that runs the XRPL MCP server locally (wallet seeds on test networks only). Install with `/plugin marketplace add florent-uzio/skills` then `/plugin install xrpl@florent-uzio-plugins`.
+- **[xrpl](./plugins/xrpl/README.md)** — Claude Code plugin that runs the XRPL MCP server locally (wallet seeds on test networks only). Install with `/plugin marketplace add florent-uzio/skills` then `/plugin install xrpl@florent-uzio`.
